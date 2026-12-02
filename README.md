@@ -14,9 +14,6 @@
 
 <br clear="all">
 
-
-<br clear="all">
-
 ---
 
 ## About Me
