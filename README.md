@@ -7,7 +7,7 @@
 
 <img align="right" width="16%" alt="" src="https://www.google.com/images/cleardot.gif">
 
-<h2 align="center">Hi, I'm Kayk Caputo</h3>
+<h3 align="center">Hi, I'm Kayk Caputo</h3>
 
 <h4 align="center">Software engineer and weirdo.</p>
 <h4 align="center">I make bugs professionally and games recreationally.</p>
