@@ -1,26 +1,30 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+          srcset="https://wsrv.nl/?url=github.com%2FKaykCaputo.png&amp;w=320&amp;h=320&amp;fit=cover&amp;mask=circle&amp;mbg=0d1117&amp;output=webp">
+  <img align="left" width="16%" alt="Kayk Caputo"
+       src="https://wsrv.nl/?url=github.com%2FKaykCaputo.png&amp;w=320&amp;h=320&amp;fit=cover&amp;mask=circle&amp;mbg=ffffff&amp;output=webp">
+</picture>
 
-<h1 align="center">Hi, I'm Kayk Caputo</h1>
+<img align="right" width="16%" alt="" src="https://www.google.com/images/cleardot.gif">
 
-<p align="center">
-  Software Engineer and weirdo
-</p>
+<h3 align="center">Hi, I'm Kayk Caputo&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</h3>
 
-<p align="center">
-  I like building things, exploring ideas, and learning along the way.
-</p>
+<p align="center">Software engineer and weirdo.&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</p>
+
+<p align="center">I make bugs professionally and games recreationally.&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</p>
+
+
+<br clear="all">
 
 ---
 
 ## About Me
 
-I'm a developer driven by curiosity and a desire to understand how things work.  
-Whether I'm building systems or experimenting with new ideas, I'm always trying to improve and learn.
+I make games and little apps, usually because I want to play something that doesn’t exist yet or see if an idea actually works. Sometimes I end up spending the whole evening on one stupid detail. It’s usually my favorite part.
 
-When I'm not coding, you'll probably find me gaming, watching something, playing guitar, or getting lost in some deep philosophical rabbit hole.
+When I’m away from the keyboard, I’m usually playing guitar, playing a game, or getting a little too deep into philosophy.
 
 ---
-
-
 
 ## My Games
 
@@ -59,13 +63,13 @@ When I'm not coding, you'll probably find me gaming, watching something, playing
   </tr>
   <tr>
     <td align="center">
-      A chaotic Pong roguelite where the ball is your weapon.
+      A Pong roguelite. The ball is your weapon, so try to keep track of it.
     </td>
     <td align="center">
-      A tactical roguelite deckbuilder where time is your weapon.
+      A tactical roguelite deckbuilder where you can use time as a weapon.
     </td>
     <td align="center">
-      A chaotic action roguelike where Hell is a corporation and you're trying to quit.
+      An action roguelike where Hell is a corporation. You work there. You'd like to quit.
     </td>
   </tr>
   <tr>
@@ -96,7 +100,24 @@ When I'm not coding, you'll probably find me gaming, watching something, playing
   </tr>
 </table>
 
+---
 
+<h2 align="center">Try Whats3DS</h2>
+
+<table align="center">
+  <tr>
+    <td width="96" align="center">
+      <a href="https://github.com/KaykCaputo/Whats3DS">
+        <img src="https://raw.githubusercontent.com/KaykCaputo/Whats3DS/master/assets/icon.png" width="64" alt="Whats3DS">
+      </a>
+    </td>
+    <td align="center">
+      <strong>WhatsApp on the Nintendo 3DS.</strong><br>
+      Read and send messages to your family in a unexpected device.<br>
+      <a href="https://github.com/KaykCaputo/Whats3DS">Install Whats3DS</a>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -132,7 +153,7 @@ When I'm not coding, you'll probably find me gaming, watching something, playing
 ---
 
 <p align="center">
-  Building, learning, and occasionally overthinking everything.
+  I probably overthought this README. The Pikachu stays.
 </p>
 
 <p align="center">
