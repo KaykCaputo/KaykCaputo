@@ -7,11 +7,12 @@
 
 <img align="right" width="16%" alt="" src="https://www.google.com/images/cleardot.gif">
 
-<h3 align="center">Hi, I'm Kayk Caputo&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</h3>
+<h3 align="center">Hi, I'm Kayk Caputo</h3>
 
-<p align="center">Software engineer and weirdo.&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</p>
+<p align="center">Software engineer and weirdo.</p>
+<p align="center">I make bugs professionally and games recreationally.</p>
 
-<p align="center">I make bugs professionally and games recreationally.&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</p>
+<br clear="all">
 
 
 <br clear="all">
